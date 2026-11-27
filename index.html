@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07111f"><meta name="description" content="JARVIS 3.8 FLASH personal voice AI assistant">
+<link rel="manifest" href="manifest.json"><title>JARVIS 3.8 FLASH</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<header><div class="brand"><span class="orb"></span><div><b>J.A.R.V.I.S.</b><small>3.8 FLASH • PERSONAL AI</small></div></div><span id="status" class="status">SYSTEM READY</span></header>
+<main>
+<section class="hero"><div class="core"><div class="ring r1"></div><div class="ring r2"></div><div class="core-dot"></div></div>
+<h1 id="greeting">Welcome back.</h1><p id="subtitle">JARVIS 3.8 FLASH is ready. What can I do for you?</p>
+<button id="listen" class="mic" type="button"><span>🎙</span><b> TAP TO SPEAK</b></button><small id="heard">Microphone is ready when you are.</small></section>
+<section class="quick">
+<button type="button" data-cmd="What time is it?">◷<small>TIME</small></button><button type="button" data-cmd="Search the web for the latest AI news">⌕<small>SEARCH</small></button><button type="button" data-cmd="Open YouTube">▶<small>YOUTUBE</small></button><button type="button" data-cmd="Show my trading journal">↗<small>JOURNAL</small></button>
+</section>
+<section class="panel"><div class="panel-head"><b>CONVERSATION</b><button id="clear" class="text-btn" type="button">CLEAR</button></div>
+<div id="chat" class="chat" aria-live="polite"><div class="msg bot">JARVIS 3.8 FLASH online. Add your Gemini API key in Settings to enable AI conversations. Voice shortcuts work without an API key.</div></div>
+<form id="sendForm"><input id="message" autocomplete="off" placeholder="Talk to JARVIS…" aria-label="Message JARVIS"><button aria-label="Send" type="submit">➤</button></form></section>
+<section class="panel"><div class="panel-head"><b>PERSONAL SYSTEMS</b><button id="settingsOpen" class="text-btn" type="button">SETTINGS ⚙</button></div>
+<div class="tiles"><button id="journalOpen" type="button">📈<span>Trading journal</span></button><button id="notesOpen" type="button">🗒<span>Quick notes</span></button><button id="helpOpen" type="button">⌘<span>Commands</span></button></div></section>
+</main><footer>JARVIS 3.8 FLASH • PERSONAL ASSISTANT</footer></div>
+<dialog id="settings"><div class="modal-head"><b>JARVIS 3.8 FLASH SETTINGS</b><button data-close type="button" aria-label="Close">✕</button></div>
+<label>Gemini API key<input id="apiKey" type="password" autocomplete="off" placeholder="Paste your API key"></label>
+<p class="hint">The JARVIS app version is 3.8 FLASH. The AI service is provided separately through Google's Gemini API. Your key is stored in this browser on this device; do not share this personal test build or your key.</p>
+<label class="toggle"><input id="voiceReply" type="checkbox" checked> Speak JARVIS replies aloud</label><button id="saveSettings" class="primary" type="button">SAVE SETTINGS</button></dialog>
+<dialog id="journal"><div class="modal-head"><b>TRADING JOURNAL</b><button data-close type="button">✕</button></div><p class="hint">Local XAUUSD notes only. Not connected to a broker.</p><textarea id="tradeNote" rows="5" placeholder="Date, pair, buy/sell, entry, SL, TP, setup, result…"></textarea><button id="saveTrade" class="primary" type="button">SAVE JOURNAL ENTRY</button><div id="tradeList"></div></dialog>
+<dialog id="notes"><div class="modal-head"><b>QUICK NOTES</b><button data-close type="button">✕</button></div><textarea id="noteText" rows="5" placeholder="Write a note…"></textarea><button id="saveNote" class="primary" type="button">SAVE NOTE</button><div id="noteList"></div></dialog>
+<dialog id="help"><div class="modal-head"><b>COMMAND GUIDE</b><button data-close type="button">✕</button></div><ul class="commands"><li>“Open YouTube / WhatsApp / Instagram”</li><li>“Search for …”</li><li>“What time is it?”</li><li>“Save a note …”</li><li>“Show my trading journal”</li><li>“Call [number]” opens your phone dialler</li><li>Ask any question after adding your Gemini API key</li></ul><p class="hint">Android/browser permissions determine which shortcuts work. JARVIS cannot bypass your phone lock screen or silently control every app.</p></dialog>
+<script src="app.js" defer></script>
+</body></html>
